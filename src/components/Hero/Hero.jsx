@@ -21,7 +21,7 @@ const Hero = () => {
 
         {/*btns  */}
         <div className="hero-btns">
-          <Link to="/weather" className="get-started">
+          <Link to="/" className="get-started">
             Scroll to Explore ↓
           </Link>
           {/* <Link to='#how' className='api-btn'>Browse APIs</Link> */}
