@@ -1,0 +1,284 @@
+.movie-detail {
+    padding: 120px 150px;
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.movie-left {
+    position: sticky;
+    top: 150px;
+    width: 750px;
+    height: 700px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border: 1px solid #f0f0f0;
+}
+
+.movie-left img {
+    width: 450px;
+    max-width: 90%;
+    height: auto;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+.movie-right {
+    max-width: 750px;
+    text-align: left;
+}
+
+.movie-right h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: #1f2937;
+}
+
+.movie-right p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 8px 0;
+    color: #334155;
+}
+
+.movie-info {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+}
+
+.movie-story {
+    margin-top: 25px;
+}
+
+.movie-story h4 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #1f2937;
+}
+
+.movie-story p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+.loading {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 20px;
+    color: #4b5563;
+}
+
+.error {
+    text-align: center;
+    margin-top: 100px;
+    color: #dc2626;
+    background: #fee2e2;
+    padding: 15px 25px;
+    display: inline-block;
+}
+
+
+@media screen and (max-width: 1399px) {
+    .movie-detail {
+        padding: 100px 80px;
+        gap: 60px;
+    }
+    
+    .movie-left {
+        width: 600px;
+        height: 600px;
+    }
+    
+    .movie-left img {
+        width: 380px;
+    }
+    
+    .movie-right h2 {
+        font-size: 34px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .movie-detail {
+        padding: 80px 60px;
+        gap: 50px;
+    }
+    
+    .movie-left {
+        width: 500px;
+        height: 550px;
+    }
+    
+    .movie-left img {
+        width: 320px;
+    }
+    
+    .movie-right {
+        max-width: 500px;
+    }
+    
+    .movie-right h2 {
+        font-size: 32px;
+    }
+    
+    .movie-right p {
+        font-size: 16px;
+    }
+    
+    .movie-story h4 {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .movie-detail {
+        flex-direction: column;
+        padding: 60px 40px;
+        gap: 50px;
+        align-items: center;
+    }
+    
+    .movie-left {
+        position: static;
+        width: 100%;
+        max-width: 550px;
+        height: 550px;
+    }
+    
+    .movie-left img {
+        width: 350px;
+    }
+    
+    .movie-right {
+        max-width: 100%;
+    }
+    
+    .movie-right h2 {
+        font-size: 30px;
+        text-align: center;
+    }
+    
+    .movie-info {
+        text-align: left;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .movie-detail {
+        padding: 50px 30px;
+        gap: 40px;
+    }
+    
+    .movie-left {
+        max-width: 450px;
+        height: 450px;
+    }
+    
+    .movie-left img {
+        width: 280px;
+    }
+    
+    .movie-right h2 {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+    
+    .movie-right p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+    
+    .movie-info {
+        margin: 15px 0;
+        padding: 12px;
+    }
+    
+    .movie-story {
+        margin-top: 20px;
+    }
+    
+    .movie-story h4 {
+        font-size: 20px;
+    }
+    
+    .movie-story p {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .movie-detail {
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    
+    .movie-left {
+        max-width: 100%;
+        height: 400px;
+    }
+    
+    .movie-left img {
+        width: 240px;
+    }
+    
+    .movie-right h2 {
+        font-size: 24px;
+    }
+    
+    .movie-right p {
+        font-size: 14px;
+        margin: 6px 0;
+    }
+    
+    .movie-info {
+        margin: 12px 0;
+        padding: 10px;
+    }
+    
+    .movie-story h4 {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+    
+    .movie-story p {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .movie-detail {
+        padding: 30px 15px;
+        gap: 25px;
+    }
+    
+    .movie-left {
+        height: 350px;
+    }
+    
+    .movie-left img {
+        width: 200px;
+    }
+    
+    .movie-right h2 {
+        font-size: 22px;
+    }
+    
+    .movie-right p {
+        font-size: 13px;
+    }
+    
+    .movie-info {
+        padding: 8px;
+    }
+    
+    .movie-story h4 {
+        font-size: 17px;
+    }
+}

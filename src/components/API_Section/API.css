@@ -1,0 +1,267 @@
+.api {
+    width: 100%;
+    padding: 80px 150px;
+    text-align: center;
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    background: #f9fafb;
+    justify-content: center;
+}
+
+.api h2 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.api .api-sub {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.api-grid {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.api-card {
+    padding: 35px 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+
+.api-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.api-card h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.api-card p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.api-card button {
+    margin-top: 10px;
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.api-card button:hover {
+    transform: scale(1.05);
+    background: #333;
+}
+
+
+@media screen and (max-width: 1399px) {
+    .api {
+        padding: 70px 100px;
+    }
+    
+    .api h2 {
+        font-size: 46px;
+    }
+    
+    .api-grid {
+        gap: 25px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .api {
+        padding: 60px 60px;
+    }
+    
+    .api h2 {
+        font-size: 42px;
+    }
+    
+    .api .api-sub {
+        font-size: 18px;
+    }
+    
+    .api-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .api-card {
+        padding: 30px 20px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .api {
+        padding: 50px 40px;
+        min-height: auto;
+    }
+    
+    .api h2 {
+        font-size: 38px;
+    }
+    
+    .api .api-sub {
+        font-size: 17px;
+        max-width: 600px;
+    }
+    
+    .api-grid {
+        margin-top: 50px;
+        gap: 25px;
+    }
+    
+    .api-icon {
+        font-size: 48px;
+    }
+    
+    .api-card h3 {
+        font-size: 22px;
+    }
+    
+    .api-card p {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .api {
+        padding: 40px 30px;
+    }
+    
+    .api h2 {
+        font-size: 32px;
+    }
+    
+    .api .api-sub {
+        font-size: 16px;
+    }
+    
+    .api-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        max-width: 450px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .api-card {
+        padding: 30px 25px;
+    }
+    
+    .api-icon {
+        font-size: 45px;
+    }
+    
+    .api-card h3 {
+        font-size: 22px;
+    }
+    
+    .api-card p {
+        font-size: 16px;
+    }
+    
+    .api-card button {
+        padding: 10px 25px;
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .api {
+        padding: 35px 20px;
+    }
+    
+    .api h2 {
+        font-size: 28px;
+    }
+    
+    .api .api-sub {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+    
+    .api-grid {
+        margin-top: 40px;
+        gap: 20px;
+    }
+    
+    .api-card {
+        padding: 25px 20px;
+    }
+    
+    .api-icon {
+        font-size: 40px;
+        margin-bottom: 15px;
+    }
+    
+    .api-card h3 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+    
+    .api-card p {
+        font-size: 15px;
+        margin-bottom: 15px;
+    }
+    
+    .api-card button {
+        padding: 10px 22px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .api {
+        padding: 30px 15px;
+    }
+    
+    .api h2 {
+        font-size: 24px;
+    }
+    
+    .api .api-sub {
+        font-size: 14px;
+    }
+    
+    .api-card {
+        padding: 20px 15px;
+    }
+    
+    .api-icon {
+        font-size: 36px;
+    }
+    
+    .api-card h3 {
+        font-size: 18px;
+    }
+    
+    .api-card p {
+        font-size: 14px;
+    }
+    
+    .api-card button {
+        padding: 8px 20px;
+        font-size: 13px;
+    }
+}
+

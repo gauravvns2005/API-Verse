@@ -1,0 +1,468 @@
+.weather {
+  min-height: 90vh;
+  padding: 0px 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 90px;
+}
+
+.search-bar {
+  text-align: center;
+  margin-bottom: 40px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.search-bar h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-bar input {
+  padding: 13px 20px;
+  width: 280px;
+  border: 2px solid #e5e5e5;
+  outline: none;
+  background: white;
+  font-size: 16px;
+}
+
+.search-btn {
+  padding: 15px 25px;
+  border: none;
+  background: #000;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  font-weight: 500;
+  outline: none;
+  min-width: 120px;
+}
+
+.search-btn:hover {
+  transform: scale(1.05);
+}
+
+.loading {
+  margin-top: 30px;
+  font-size: 18px;
+  color: #666;
+}
+
+.error {
+  margin-top: 20px;
+  color: #dc2626;
+  font-size: 16px;
+  padding: 10px 20px;
+  background: #fee2e2;
+}
+
+.weather-cards {
+  background: white;
+  padding: 50px 60px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  margin-top: 30px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.weather-cards h1 {
+  font-size: 120px;
+  margin: 10px 0;
+  color: #333;
+  line-height: 1;
+}
+
+.weather-cards h1 span {
+  font-size: 40px;
+  color: #666;
+}
+
+.weather-cards h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.weather-cards p {
+  font-size: 18px;
+  color: #64748b;
+  text-transform: capitalize;
+}
+
+.stats {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding-top: 30px;
+  border-top: 1px solid #eee;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 100px;
+}
+
+.stats .stat-icon {
+  font-size: 28px;
+}
+
+.stats h2 {
+  font-size: 16px;
+  color: #666;
+  font-weight: normal;
+  margin: 0;
+}
+
+.stats p {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+.other-info {
+  margin-top: 40px;
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.other-card {
+  background: white;
+  padding: 25px 35px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  min-width: 160px;
+  flex: 1;
+  max-width: 200px;
+}
+
+.other-card h3 {
+  margin-bottom: 10px;
+  color: #666;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.other-card p {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+@media screen and (max-width: 1399px) {
+  .weather {
+    padding: 0px 100px;
+  }
+
+  .weather-cards {
+    max-width: 900px;
+    padding: 40px 50px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .weather {
+    padding: 0px 60px;
+  }
+
+  .search-bar h1 {
+    font-size: 45px;
+  }
+
+  .weather-cards {
+    max-width: 800px;
+    padding: 40px;
+  }
+
+  .weather-cards h1 {
+    font-size: 100px;
+  }
+
+  .weather-cards h2 {
+    font-size: 28px;
+  }
+
+  .other-info {
+    gap: 15px;
+  }
+
+  .other-card {
+    min-width: 140px;
+    padding: 20px 25px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .weather {
+    padding: 0px 40px;
+    margin-top: 80px;
+  }
+
+  .search-bar h1 {
+    font-size: 40px;
+  }
+
+  .search-bar input {
+    width: 280px;
+    padding: 12px 20px;
+  }
+
+  .search-btn {
+    padding: 12px 25px;
+    min-width: 100px;
+  }
+
+  .weather-cards {
+    padding: 35px 30px;
+  }
+
+  .weather-cards h1 {
+    font-size: 90px;
+  }
+
+  .weather-cards h1 span {
+    font-size: 35px;
+  }
+
+  .weather-cards h2 {
+    font-size: 26px;
+  }
+
+  .stats {
+    gap: 20px;
+  }
+
+  .stats div {
+    min-width: 80px;
+  }
+
+  .stats p {
+    font-size: 20px;
+  }
+
+  .other-info {
+    gap: 15px;
+  }
+
+  .other-card {
+    min-width: 130px;
+    padding: 20px;
+  }
+
+  .other-card p {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .weather {
+    padding: 0px 30px;
+    margin-top: 70px;
+  }
+
+  .search-bar {
+    margin-bottom: 30px;
+  }
+
+  .search-bar h1 {
+    font-size: 35px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .search-bar input {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .search-btn {
+    width: 100%;
+    max-width: 400px;
+    margin-left: 0;
+  }
+
+  .weather-cards {
+    padding: 30px 20px;
+  }
+
+  .weather-cards h1 {
+    font-size: 70px;
+  }
+
+  .weather-cards h1 span {
+    font-size: 30px;
+  }
+
+  .weather-cards h2 {
+    font-size: 24px;
+  }
+
+  .weather-cards p {
+    font-size: 16px;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .stats div {
+    width: 100%;
+    max-width: 250px;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 15px;
+    background: #f9fafb;
+  }
+
+  .stats .stat-icon {
+    order: -1;
+  }
+
+  .stats h2 {
+    margin: 0;
+    flex: 1;
+    text-align: left;
+  }
+
+  .stats p {
+    font-size: 20px;
+  }
+
+  .other-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .other-card {
+    width: 100%;
+    max-width: 300px;
+    min-width: auto;
+    padding: 20px;
+  }
+
+  .other-card h3 {
+    font-size: 18px;
+  }
+
+  .other-card p {
+    font-size: 24px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .weather {
+    padding: 0px 20px;
+    margin-top: 60px;
+  }
+
+  .search-bar h1 {
+    font-size: 30px;
+  }
+
+  .search-bar input {
+    padding: 12px 15px;
+    font-size: 15px;
+  }
+
+  .search-btn {
+    padding: 12px 20px;
+    font-size: 15px;
+  }
+
+  .weather-cards {
+    padding: 25px 15px;
+  }
+
+  .weather-cards h1 {
+    font-size: 60px;
+  }
+
+  .weather-cards h1 span {
+    font-size: 25px;
+  }
+
+  .weather-cards h2 {
+    font-size: 22px;
+  }
+
+  .stats div {
+    max-width: 100%;
+    padding: 8px 12px;
+  }
+
+  .stats p {
+    font-size: 18px;
+  }
+
+  .other-card {
+    padding: 15px;
+  }
+
+  .other-card h3 {
+    font-size: 16px;
+  }
+
+  .other-card p {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .weather {
+    padding: 0px 15px;
+  }
+
+  .search-bar h1 {
+    font-size: 26px;
+  }
+
+  .weather-cards h1 {
+    font-size: 50px;
+  }
+
+  .weather-cards h1 span {
+    font-size: 22px;
+  }
+
+  .weather-cards h2 {
+    font-size: 20px;
+  }
+
+  .stats p {
+    font-size: 16px;
+  }
+
+  .stats .stat-icon {
+    font-size: 24px;
+  }
+
+  .other-card p {
+    font-size: 20px;
+  }
+}

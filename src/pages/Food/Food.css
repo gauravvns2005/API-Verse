@@ -1,0 +1,329 @@
+.food {
+    padding: 0px 150px;
+    text-align: center;
+    margin-top: 90px;
+    margin-bottom: 90px;
+}
+
+.food-title {
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.food-sub {
+    font-size: 20px;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.food-search {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.food-search input {
+    padding: 12px 20px;
+    width: 320px;
+    outline: none;
+    border: 2px solid #e5e5e5;
+    background: white;
+    font-size: 16px;
+}
+
+.food-search input:focus {
+    border-color: #000;
+}
+
+.food-search button {
+    padding: 12px 25px;
+    background: #000;
+    color: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    min-width: 100px;
+}
+
+.food-search button:hover {
+    background: #1f2937;
+    transform: scale(1.05);
+}
+
+
+
+.meal-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.meal-card {
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    background: white;
+}
+
+
+
+.meal-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    background: #fafafa;
+    border: 1px solid #f0f0f0;
+}
+
+.meal-card h3 {
+    font-size: 23px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    color: #1f2937;
+    line-height: 1.3;
+}
+
+.recipe-btn {
+    padding: 12px 25px;
+    background: #000;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+}
+
+.recipe-btn:hover {
+    transform: scale(1.05);
+}
+
+.loading {
+    margin-top: 50px;
+    font-size: 18px;
+    color: #4b5563;
+}
+
+.error {
+    margin-top: 50px;
+    color: #dc2626;
+    background: #fee2e2;
+    padding: 15px 25px;
+    display: inline-block;
+}
+
+
+@media screen and (max-width: 1399px) {
+    .food {
+        padding: 0px 100px;
+    }
+    
+    .meal-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 25px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .food {
+        padding: 0px 60px;
+    }
+    
+    .food-title {
+        font-size: 45px;
+    }
+    
+    .food-sub {
+        font-size: 18px;
+    }
+    
+    .food-search input {
+        width: 280px;
+    }
+    
+    .meal-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+    }
+    
+    .meal-card img {
+        height: 230px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .food {
+        padding: 0px 40px;
+        margin-top: 80px;
+        margin-bottom: 70px;
+    }
+    
+    .food-title {
+        font-size: 40px;
+    }
+    
+    .food-sub {
+        font-size: 17px;
+    }
+    
+    .food-search {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .food-search input {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .food-search button {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+    .food-filter {
+        width: 100%;
+        max-width: 400px;
+        margin-left: 0;
+    }
+    
+    .meal-grid {
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 20px;
+    }
+    
+    .meal-card {
+        padding: 20px;
+    }
+    
+    .meal-card img {
+        height: 210px;
+    }
+    
+    .meal-card h3 {
+        font-size: 21px;
+    }
+}
+@media screen and (max-width: 767px) {
+    .food {
+        padding: 0px 30px;
+        margin-top: 70px;
+        margin-bottom: 60px;
+    }
+    
+    .food-title {
+        font-size: 35px;
+    }
+    
+    .food-sub {
+        font-size: 16px;
+    }
+    
+    .meal-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        max-width: 450px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .meal-card {
+        max-width: 100%;
+    }
+    
+    .meal-card img {
+        height: 250px;
+    }
+    
+    .meal-card h3 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    
+    .recipe-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .food {
+        padding: 0px 20px;
+        margin-top: 60px;
+        margin-bottom: 50px;
+    }
+    
+    .food-title {
+        font-size: 30px;
+    }
+    
+    .food-sub {
+        font-size: 15px;
+    }
+    
+    .food-search input {
+        padding: 10px 15px;
+        font-size: 15px;
+    }
+    
+    .food-search button {
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+    
+    .food-filter {
+        padding: 10px 15px;
+        font-size: 15px;
+    }
+    
+    .meal-grid {
+        gap: 20px;
+    }
+    
+    .meal-card {
+        padding: 18px;
+    }
+    
+    .meal-card img {
+        height: 220px;
+    }
+    
+    .meal-card h3 {
+        font-size: 20px;
+        margin-top: 12px;
+    }
+    
+    .recipe-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .food {
+        padding: 0px 15px;
+    }
+    
+    .food-title {
+        font-size: 26px;
+    }
+    
+    .meal-card img {
+        height: 200px;
+    }
+    
+    .meal-card h3 {
+        font-size: 19px;
+    }
+}
